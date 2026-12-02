@@ -3,7 +3,8 @@
 Comparing a vanilla RNN (`SimpleRNN`) and an LSTM on 3-class Indonesian sentiment classification (negative / neutral / positive), using the SmSA dataset from the IndoNLU benchmark.
 
 **Course:** Deep Learning | **Author:** Reydeuss
-**Notebook:** [`GSLC_2_Deep_Learning.ipynb`](GSLC_2_Deep_Learning.ipynb) (Google Colab, GPU runtime)
+
+**Notebook:** [`notebook.ipynb`](notebook.ipynb) (Google Colab, GPU runtime)
 
 ## Contents
 
@@ -124,7 +125,7 @@ Google Colab with a GPU runtime. Libraries: TensorFlow / Keras, pandas, NumPy, s
 
 ### 5.2 Running the notebook
 
-1. Open `GSLC_2_Deep_Learning.ipynb` in Google Colab (or upload it).
+1. Open `notebook.ipynb` in Google Colab (or upload it).
 2. Set the runtime to GPU (Runtime → Change runtime type).
 3. Run all cells top to bottom (Runtime → Run all). Data is downloaded from GitHub automatically; no manual upload is needed. Training takes a few minutes, most of it the SimpleRNN runs.
 
