@@ -198,7 +198,7 @@ The full notebook also stores histories and predictions for plotting, computes t
 ```
 .
 ├── README.md
-├── GSLC_2_Deep_Learning.ipynb
+├── notebook.ipynb
 ├── LICENSE.md
 └── figures/
     ├── curves_confusion.png
